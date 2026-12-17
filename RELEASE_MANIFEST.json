@@ -1,0 +1,11 @@
+{
+  "tag": "v1.0",
+  "assets": [
+    {
+      "file": "pol_flow_model.pth",
+      "run": "pol_flow",
+      "sha256": "8b9fe23c1fd86f95ec46e11664ca20696edc0c600805152375f1e73093b92128",
+      "bytes": 2673362
+    }
+  ]
+}
