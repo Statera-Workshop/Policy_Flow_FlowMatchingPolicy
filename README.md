@@ -8,7 +8,7 @@ Part of the Physical AI Spider Grid (PAI-SG) Phase 2 series of the Statera Worki
 
 | item | function (Taxonomy v0.8) | learning paradigm | evidence_level | S verdict (seed 777) | value |
 |---|---|---|---|---|---|
-| FlowMatchingPolicy | M08 control.action_policy | imitation | from_scratch | pass | 0.876 mean over 6 seeds (range 0.872 - 0.886) |
+| FlowMatchingPolicy | M08 control.action_policy | imitation | from_scratch | pass | 0.876 mean over 8 seeds (range 0.872 - 0.886) |
 
 ## Method
 
@@ -26,6 +26,8 @@ Paper: Lipman et al., Flow Matching (arXiv:2210.02747); flow-matching policies e
 | pol_flow_s780 | 780 | pass | chunk_skill_vs_mean | 0.874 | 0.135 -> 0.056 | 0.07 | mse_mean_baseline=0.169, mse_10step=0.021, steps=200000, peak_vram_gb=0.050, params=667424 |
 | pol_flow_s781 | 781 | pass | chunk_skill_vs_mean | 0.874 | 0.135 -> 0.055 | 0.07 | mse_mean_baseline=0.169, mse_10step=0.021, steps=200000, peak_vram_gb=0.050, params=667424 |
 | pol_flow_s782 | 782 | pass | chunk_skill_vs_mean | 0.886 | 0.135 -> 0.054 | 0.07 | mse_mean_baseline=0.169, mse_10step=0.019, steps=200000, peak_vram_gb=0.050, params=667424 |
+| pol_flow_s783 | 783 | pass | chunk_skill_vs_mean | 0.878 | 0.134 -> 0.055 | 0.07 | mse_mean_baseline=0.169, mse_10step=0.021, steps=200000, peak_vram_gb=0.050, params=667424 |
+| pol_flow_s784 | 784 | pass | chunk_skill_vs_mean | 0.880 | 0.135 -> 0.056 | 0.07 | mse_mean_baseline=0.169, mse_10step=0.020, steps=200000, peak_vram_gb=0.050, params=667424 |
 
 S verdict rule: completed; training loss of the last 10 % of the steps <= 0.8 x the first 10 % (1.05 for a fine-tune that starts from a converged model, 0.95-1.0 for adaptation); value >= the job's minimum (stored in `results/<run>/result.json`). `loss.jsonl` holds every step.
 
